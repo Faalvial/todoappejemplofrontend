@@ -1,5 +1,5 @@
 // Aún no lo enlazaremos en la nube, experimentaremos una falla común apuntando erróneamente de forma externa
-const API_URL = 'https://ejemplotodoapp.onrender.com';
+const API_URL = 'https://ejemplotodoapp.onrender.com/api/todos'; // URL externa apuntando a un backend desplegado en Render.com
 
 let currentTodos = [];
 let selectedId = null;
